@@ -9,11 +9,12 @@
 **AAAI 2027 · Main Technical Track**
 
 [![AAAI 2027 Accepted](https://img.shields.io/badge/AAAI_2027-Accepted-2563eb)](https://openreview.net/forum?id=fphW08Gl4k)
+[![Project page](https://img.shields.io/badge/Project-Website-16803c)](https://samuel-then-portfolio.netlify.app/projects/photon-limited-alignment/)
 [![Paper](https://img.shields.io/badge/Paper-PDF-b31b1b)](docs/paper.pdf)
 [![Supplement](https://img.shields.io/badge/Supplement-PDF-64748b)](docs/supplementary.pdf)
 [![Models](https://img.shields.io/badge/Hugging_Face-Models-ffcc4d)](https://huggingface.co/samuelthen/DUALQUANTA)
 
-[Paper](docs/paper.pdf) · [Supplement](docs/supplementary.pdf) · [OpenReview](https://openreview.net/forum?id=fphW08Gl4k) · [Models](https://huggingface.co/samuelthen/DUALQUANTA) · [Reproduction guide](docs/reproducing.md)
+[Project page](https://samuel-then-portfolio.netlify.app/projects/photon-limited-alignment/) · [Paper](docs/paper.pdf) · [Supplement](docs/supplementary.pdf) · [OpenReview](https://openreview.net/forum?id=fphW08Gl4k) · [Models](https://huggingface.co/samuelthen/DUALQUANTA) · [Reproduction guide](docs/reproducing.md)
 
 </div>
 
