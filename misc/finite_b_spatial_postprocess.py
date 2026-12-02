@@ -15,6 +15,10 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
 
 import numpy as np
 
@@ -23,7 +27,7 @@ from finite_b_spatial_displacement_validation import (
     kappa, pixel_positions, run_condition,
 )
 
-OUT_DIR = Path(__file__).resolve().parent / "runs" / "finite_b_spatial_displacement"
+OUT_DIR = ROOT / "runs" / "finite_b_spatial_displacement"
 N_BOOT = 2000
 MAIN_TABLE_LAMBDAS = [3.25, 7.0, 11.0, 14.0]
 PATCH_OPT_GRID = np.arange(0.1, 18.0 + 1e-9, 0.01)

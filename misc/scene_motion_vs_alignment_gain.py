@@ -26,13 +26,16 @@ from __future__ import annotations
 import csv
 import json
 from pathlib import Path
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
 
 import numpy as np
 import torch
 from scipy.stats import spearmanr
 from torchvision.models.optical_flow import Raft_Large_Weights, raft_large
 
-ROOT = Path(__file__).resolve().parent
 
 from src.analysis.offset_energy import (
     HALF_WIN, compute_dalign_components, list_first_window_scenes, load_rgb_sequence,

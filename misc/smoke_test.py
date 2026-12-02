@@ -7,7 +7,7 @@ Fast enough to run in minutes; representative enough to catch broken checkpoints
 For full reproduction run evaluate.py with --sliding_window on each checkpoint.
 
 Usage:
-    python smoke_test.py [--device cuda:0] [--data_root /path/to/i2-2kfps_v1_png]
+    python misc/smoke_test.py [--device cuda:0] [--data_root /path/to/i2-2kfps_v1_png]
 
 Pass tolerance:  ±0.50 dB  (wider than full-run due to reduced sample size)
 Warn tolerance:  ±0.80 dB
@@ -19,7 +19,7 @@ import torch
 from torch.amp import autocast
 
 # ── paths ─────────────────────────────────────────────────────────────────────
-REPO_DIR   = os.path.dirname(os.path.abspath(__file__))
+REPO_DIR   = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, REPO_DIR)
 
 DEFAULT_DATA = "/home/samuel/dataset/i2-2kfps_v1_png"

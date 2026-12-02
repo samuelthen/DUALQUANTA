@@ -31,6 +31,10 @@ import gc
 import json
 import os
 from pathlib import Path
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
 from typing import Dict, List, Tuple
 
 import numpy as np
@@ -39,7 +43,6 @@ from PIL import Image
 from scipy.stats import spearmanr
 from torchvision.models.optical_flow import Raft_Large_Weights, raft_large
 
-ROOT = Path(__file__).resolve().parent
 os.environ.setdefault("MPLCONFIGDIR", str(ROOT / ".matplotlib-cache"))
 
 from src.analysis.offset_energy import (

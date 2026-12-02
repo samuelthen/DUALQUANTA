@@ -51,6 +51,10 @@ from __future__ import annotations
 import argparse
 import json
 from pathlib import Path
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
 
 import numpy as np
 
@@ -273,7 +277,7 @@ def run_estimator_comparison(lambda_bar: float, B: int, n_trials: int,
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--out-dir", type=Path,
-                    default=Path(__file__).resolve().parent / "runs" / "spatial_shift_fixed_domain")
+                    default=ROOT / "runs" / "spatial_shift_fixed_domain")
     p.add_argument("--n-trials", type=int, default=N_TRIALS)
     p.add_argument("--skip-main", action="store_true")
     p.add_argument("--skip-comparison", action="store_true")

@@ -25,6 +25,10 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
 
 import numpy as np
 
@@ -174,7 +178,7 @@ def paired_comparison_check(rng: np.random.Generator, n_trials: int) -> list[dic
 
 
 def main() -> None:
-    out_dir = Path(__file__).resolve().parent / "runs" / "spatial_shift_fixed_domain"
+    out_dir = ROOT / "runs" / "spatial_shift_fixed_domain"
     rng = np.random.default_rng(SEED)
 
     print("=== Check 1: grid-resolution sensitivity (baseline vs 2x resolution, same data) ===")

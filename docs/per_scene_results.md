@@ -1,5 +1,7 @@
 # Per-Scene Evaluation Results
 
+This archive retains the original release's table labels and evaluation-log conventions. For current paper table numbering and aggregate results, see the [reproduction guide](reproducing.md).
+
 Per-scene PSNR/SSIM/LPIPS for every checkpoint reported in the paper, computed from raw per-window
 eval logs in `optical_flow_ablation`, `spad-net`, and `spad-net-color` (this project's earlier working
 directories). Every model below was matched to its DUALQUANTA checkpoint by exact `(epoch,

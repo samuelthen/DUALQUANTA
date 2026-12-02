@@ -22,7 +22,7 @@ Output:
   runs/viz_offsets/viz_full/<scene>_s####.png          (combined panels)
   runs/viz_offsets/individual/<scene>_s####/*.png       (per-model diagrams)
 """
-import argparse, os
+import argparse, os, sys
 import cv2
 import numpy as np
 import torch
@@ -31,11 +31,13 @@ from torch.amp import autocast
 from torch.utils.data import DataLoader
 from tqdm import tqdm
 
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
 from src import SPADNet, SPADDataset, build_first_window
 from src.utils import load_config, load_checkpoint
 from evaluate import load_quiver_model, _is_quiver_ckpt
 
-ROOT      = os.path.dirname(os.path.abspath(__file__))
 CKPT_DIR  = os.path.join(ROOT, 'checkpoints', 'table1_mono')
 CONFIG_DIR = os.path.join(ROOT, 'configs', 'mono')
 TEST_ROOT_DEFAULT = '/home/samuel/dataset/i2-2kfps_v1_png/test'

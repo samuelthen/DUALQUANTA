@@ -40,6 +40,10 @@ from __future__ import annotations
 import argparse
 import json
 from pathlib import Path
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
 
 import numpy as np
 
@@ -100,7 +104,7 @@ def run_condition_pooled(B: int, lam: float, c: float, K: int,
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--out-dir", type=Path,
-                    default=Path(__file__).resolve().parent / "runs" / "finite_b_displacement_validation")
+                    default=ROOT / "runs" / "finite_b_displacement_validation")
     p.add_argument("--k-values", type=int, nargs="+", default=[32, 64])
     p.add_argument("--n-trials", type=int, default=50_000)
     p.add_argument("--c", type=float, default=DEFAULT_C)

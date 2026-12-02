@@ -2,10 +2,10 @@
 
 The repository contains both parts of the DCN-versus-detectability analysis:
 
-- `plot_offset_energy_vs_dalign.py` computes DCN offset-energy enrichment over 31 scenes.
-- `plot_dalign_heatmap.py` computes the physical map and renders the paper heatmap.
+- `misc/plot_offset_energy_vs_dalign.py` computes DCN offset-energy enrichment over 31 scenes.
+- `misc/plot_dalign_heatmap.py` computes the physical map and renders the paper heatmap.
 
-Neither script depends on the legacy analysis directory outside this repository. The i2-2kfps data and trained checkpoints remain external inputs.
+Run these commands from the repository root. The CLIs default to one selected temporal pair; the paper reports aggregation over all ten neighbors. Neither script depends on the legacy analysis directory outside this repository. The i2-2kfps data and trained checkpoints remain external inputs.
 
 ## Linear clipped heatmap
 
@@ -20,7 +20,7 @@ This clipping is display-only. The cached `D_align` values and all decile calcul
 Run the default frame-1 to frame-6 analysis with:
 
 ```bash
-python plot_dalign_heatmap.py \
+python misc/plot_dalign_heatmap.py \
   --test-root /path/to/i2-2kfps_v1_png/test \
   --scene test_00008
 ```
@@ -56,10 +56,10 @@ The DCN script evaluates `dcn_h2`, `dcn_h4`, `dcn_h8`, and `dcn_h16`. At every a
 E_offset(x) = mean over 8 deformable groups and 9 kernel points of (dx^2 + dy^2).
 ```
 
-Each scene is normalized by its mean offset energy. Full-resolution `D_align` is mean-pooled onto the corresponding DCN grid, then grouped using common decile boundaries for that scale. Scene-level bin means are averaged so large scenes do not masquerade as independent replicates.
+For the selected temporal pair, each scene is normalized by its mean offset energy. Full-resolution `D_align` is mean-pooled onto the corresponding DCN grid, then grouped using common decile boundaries for that scale. Scene-level bin means are averaged so large scenes do not masquerade as independent replicates.
 
 ```bash
-python plot_offset_energy_vs_dalign.py \
+python misc/plot_offset_energy_vs_dalign.py \
   --test-root /path/to/i2-2kfps_v1_png/test \
   --ckpt-dir checkpoints/table1_mono
 ```

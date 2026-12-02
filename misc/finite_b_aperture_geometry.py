@@ -38,6 +38,10 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
 
 import numpy as np
 
@@ -101,7 +105,7 @@ def report(name: str, lam: np.ndarray, dlam_dx: np.ndarray, dlam_dy: np.ndarray,
 
 
 def main() -> None:
-    out_dir = Path(__file__).resolve().parent / "runs" / "finite_b_aperture_geometry"
+    out_dir = ROOT / "runs" / "finite_b_aperture_geometry"
     out_dir.mkdir(parents=True, exist_ok=True)
 
     results = []

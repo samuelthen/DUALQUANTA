@@ -48,6 +48,10 @@ from __future__ import annotations
 import argparse
 import json
 from pathlib import Path
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
 
 import numpy as np
 
@@ -197,7 +201,7 @@ def bootstrap_var_ci(d_hat: np.ndarray, n_boot: int = N_BOOT, seed: int = 0) -> 
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--out-dir", type=Path,
-                    default=Path(__file__).resolve().parent / "runs" / "spatial_shift_gain_joint")
+                    default=ROOT / "runs" / "spatial_shift_gain_joint")
     p.add_argument("--n-trials", type=int, default=N_TRIALS)
     p.add_argument("--skip-main", action="store_true")
     p.add_argument("--skip-bcheck", action="store_true")

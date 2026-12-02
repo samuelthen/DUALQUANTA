@@ -10,3 +10,4 @@ tqdm
 pyyaml
 lpips
 wandb
+huggingface_hub
