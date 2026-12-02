@@ -1,6 +1,6 @@
 # Reproducing the paper
 
-Installation, checkpoint layout, full result tables, evaluation, and training commands for DUALQUANTA. Run commands from the repository root. See the [project overview](../README.md), [paper](paper.pdf), and [supplement](supplementary.pdf).
+Installation, checkpoint layout, full result tables, evaluation, and training commands for DUALQUANTA. Run commands from the repository root. See the [project overview](../README.md) and [project website](https://samuel-then-portfolio.netlify.app/projects/photon-limited-alignment/).
 
 ## Requirements
 

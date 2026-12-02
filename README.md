@@ -10,11 +10,11 @@
 
 [![AAAI 2027 Accepted](https://img.shields.io/badge/AAAI_2027-Accepted-2563eb)](https://openreview.net/forum?id=fphW08Gl4k)
 [![Project page](https://img.shields.io/badge/Project-Website-16803c)](https://samuel-then-portfolio.netlify.app/projects/photon-limited-alignment/)
-[![Paper](https://img.shields.io/badge/Paper-PDF-b31b1b)](docs/paper.pdf)
-[![Supplement](https://img.shields.io/badge/Supplement-PDF-64748b)](docs/supplementary.pdf)
 [![Models](https://img.shields.io/badge/Hugging_Face-Models-ffcc4d)](https://huggingface.co/samuelthen/DUALQUANTA)
 
-[Project page](https://samuel-then-portfolio.netlify.app/projects/photon-limited-alignment/) · [Paper](docs/paper.pdf) · [Supplement](docs/supplementary.pdf) · [OpenReview](https://openreview.net/forum?id=fphW08Gl4k) · [Models](https://huggingface.co/samuelthen/DUALQUANTA) · [Reproduction guide](docs/reproducing.md)
+[Project page](https://samuel-then-portfolio.netlify.app/projects/photon-limited-alignment/) · [OpenReview](https://openreview.net/forum?id=fphW08Gl4k) · [Models](https://huggingface.co/samuelthen/DUALQUANTA) · [Reproduction guide](docs/reproducing.md)
+
+**Preprint coming soon.**
 
 </div>
 
@@ -149,7 +149,7 @@ See the [training guide](docs/reproducing.md#training) for Bayer and colour abla
 DUALQUANTA/
 ├── configs/                  # Monochrome, Bayer, and colour configurations
 ├── src/                      # Models, simulation, datasets, losses, and metrics
-├── docs/                     # Paper, supplement, and reproduction documentation
+├── docs/                     # Reproduction and analysis documentation
 ├── assets/                   # README figures
 ├── misc/                     # Supplementary analysis and visualization utilities
 ├── train.py                  # SPADNet training
