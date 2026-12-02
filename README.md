@@ -164,14 +164,15 @@ Supplementary tools are indexed in [`misc/README.md`](misc/README.md). See [alig
 
 ## Citation
 
+The manuscript is accepted to AAAI-27 but has not yet been published. Until the preprint or proceedings version is released, use:
+
 ```bibtex
-@inproceedings{then2027displacement,
+@unpublished{then2026displacement,
   title     = {Where Displacement Evidence Survives: Photon-Limited Alignment
                in Few-Bit Quanta Video Restoration},
   author    = {Then, Samuel Shi Jie and Shen, Li and Zhang, Feng and Shinozaki, Hirotaka},
-  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
-  year      = {2027},
-  note      = {Accepted},
+  year      = {2026},
+  note      = {Unpublished manuscript. Accepted to the AAAI-27 Main Technical Track; to appear},
 }
 ```
 
