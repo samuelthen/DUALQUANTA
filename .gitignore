@@ -13,3 +13,7 @@ logs/
 .DS_Store
 *.swp
 checkpoints/
+
+# Draft PDFs require explicit author approval before publication.
+/docs/paper.pdf
+/docs/supplementary.pdf
