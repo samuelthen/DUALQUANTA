@@ -11,6 +11,9 @@ These tools use clean-reference motion and intensity for offline analysis. They 
 | Script | Purpose |
 |---|---|
 | [`plot_dalign_heatmap.py`](plot_dalign_heatmap.py) | Physical detectability map and percentile-clipped visualization |
+| [`plot_offset_energy_vs_dalign_full_burst.py`](plot_offset_energy_vs_dalign_full_burst.py) | All ten neighbors, four direct DCN scales, within-pair deciles, and scene-bootstrap intervals |
+| [`plot_spynet_guided_offset_vs_dalign_full_burst.py`](plot_spynet_guided_offset_vs_dalign_full_burst.py) | Final SPyNet flow-prior-plus-residual offset energy, compared with direct H/2 |
+| [`analyze_offset_controls_full_burst.py`](analyze_offset_controls_full_burst.py) | H/8 gradient, contrast, geometry, full-detectability, and shuffled controls |
 | [`plot_offset_energy_vs_dalign.py`](plot_offset_energy_vs_dalign.py) | DCN offset-energy enrichment for a selected neighbor-to-center pair |
 | [`compute_finite_b_controls.py`](compute_finite_b_controls.py) | Contrast, displacement, Poisson, and finite-B diagnostic controls |
 | [`compute_finite_b_controls_multiwindow.py`](compute_finite_b_controls_multiwindow.py) | Controls across additional temporal windows |
@@ -21,12 +24,16 @@ python misc/plot_dalign_heatmap.py \
     --test-root /path/to/i2-2kfps_v1_png/test \
     --scene test_00008
 
-python misc/plot_offset_energy_vs_dalign.py \
+python misc/plot_offset_energy_vs_dalign_full_burst.py \
     --test-root /path/to/i2-2kfps_v1_png/test \
-    --ckpt-dir checkpoints/table1_mono
+    --ckpt-dir checkpoints/table1_mono \
+    --raft-ckpt /path/to/raft_large.pth \
+    --device cuda
 ```
 
-The plotting CLI defaults to one frame pair; it is not the complete all-neighbor aggregation in the paper. Check each script's options before selecting windows or neighbors. `scene_motion_vs_alignment_gain.py` retains experiment-specific input constants for the test data and existing evaluation CSVs; adjust those paths before running it.
+The three full-burst entry points reproduce the paper's first-11-frame, ten-neighbor aggregation. They use local checkpoints, including a local RAFT-Large reference for the direct curves and controls. Run the direct-scale script before the SPyNet comparison, which reuses its diagnostic caches. See the [analysis guide](../docs/analysis.md#full-burst-paper-analysis) for all commands, outputs, and coordinate conventions.
+
+`plot_offset_energy_vs_dalign.py` defaults to one selected frame pair and retains the earlier global-decile analysis. `scene_motion_vs_alignment_gain.py` retains experiment-specific input constants for the test data and existing evaluation CSVs; adjust those paths before running it.
 
 ## Synthetic validation
 

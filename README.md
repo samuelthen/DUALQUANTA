@@ -160,7 +160,7 @@ DUALQUANTA/
 └── eval_x4k_color.py          # Zero-shot colour evaluation
 ```
 
-Supplementary tools are indexed in [`misc/README.md`](misc/README.md). See [alignment analysis](docs/analysis.md) and [per-scene results](docs/per_scene_results.md) for detailed supporting material.
+Supplementary tools are indexed in [`misc/README.md`](misc/README.md). The [alignment analysis guide](docs/analysis.md#full-burst-paper-analysis) includes commands for all-ten-neighbor DCN curves, SPyNet-guided offsets, and H/8 spatial controls with scene-bootstrap intervals. See [per-scene results](docs/per_scene_results.md) for detailed supporting material.
 
 ## Citation
 
