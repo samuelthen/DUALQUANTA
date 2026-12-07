@@ -8,7 +8,6 @@
 
 **AAAI 2027 · Main Technical Track**
 
-[![AAAI 2027 Accepted](https://img.shields.io/badge/AAAI_2027-Accepted-2563eb)](https://openreview.net/forum?id=fphW08Gl4k)
 [![arXiv](https://img.shields.io/badge/arXiv-2612.07646-b31b1b)](https://arxiv.org/abs/2612.07646)
 [![Project page](https://img.shields.io/badge/Project-Website-16803c)](https://samuel-then-portfolio.netlify.app/projects/photon-limited-alignment/)
 [![Models](https://img.shields.io/badge/Hugging_Face-Models-ffcc4d)](https://huggingface.co/samuelthen/DUALQUANTA)
