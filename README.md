@@ -9,17 +9,17 @@
 **AAAI 2027 · Main Technical Track**
 
 [![AAAI 2027 Accepted](https://img.shields.io/badge/AAAI_2027-Accepted-2563eb)](https://openreview.net/forum?id=fphW08Gl4k)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.07646-b31b1b)](https://arxiv.org/abs/2612.07646)
 [![Project page](https://img.shields.io/badge/Project-Website-16803c)](https://samuel-then-portfolio.netlify.app/projects/photon-limited-alignment/)
 [![Models](https://img.shields.io/badge/Hugging_Face-Models-ffcc4d)](https://huggingface.co/samuelthen/DUALQUANTA)
 
-[Project page](https://samuel-then-portfolio.netlify.app/projects/photon-limited-alignment/) · [OpenReview](https://openreview.net/forum?id=fphW08Gl4k) · [Models](https://huggingface.co/samuelthen/DUALQUANTA) · [Reproduction guide](docs/reproducing.md)
-
-**Preprint coming soon.**
+[Paper](https://arxiv.org/abs/2612.07646) · [PDF](https://arxiv.org/pdf/2612.07646) · [Project page](https://samuel-then-portfolio.netlify.app/projects/photon-limited-alignment/) · [OpenReview](https://openreview.net/forum?id=fphW08Gl4k) · [Models](https://huggingface.co/samuelthen/DUALQUANTA) · [Reproduction guide](docs/reproducing.md)
 
 </div>
 
 ## News
 
+- **2026-12-07:** The preprint is now available on [arXiv](https://arxiv.org/abs/2612.07646).
 - **2026-12-02:** Our paper was accepted to the **AAAI-27 Main Technical Track**.
 
 ## Overview
@@ -164,15 +164,19 @@ Supplementary tools are indexed in [`misc/README.md`](misc/README.md). The [alig
 
 ## Citation
 
-The manuscript is accepted to AAAI-27 but has not yet been published. Until the preprint or proceedings version is released, use:
+The [arXiv preprint](https://arxiv.org/abs/2612.07646) is available. The paper is accepted to the AAAI-27 Main Technical Track, with proceedings publication forthcoming. To cite the preprint, use:
 
 ```bibtex
-@unpublished{then2026displacement,
+@misc{then2026displacement,
   title     = {Where Displacement Evidence Survives: Photon-Limited Alignment
                in Few-Bit Quanta Video Restoration},
   author    = {Then, Samuel Shi Jie and Shen, Li and Zhang, Feng and Shinozaki, Hirotaka},
   year      = {2026},
-  note      = {Unpublished manuscript. Accepted to the AAAI-27 Main Technical Track; to appear},
+  eprint    = {2612.07646},
+  archivePrefix = {arXiv},
+  primaryClass = {eess.IV},
+  url       = {https://arxiv.org/abs/2612.07646},
+  note      = {Accepted to the AAAI-27 Main Technical Track; to appear},
 }
 ```
 
