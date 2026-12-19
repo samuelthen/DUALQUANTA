@@ -1,0 +1,32 @@
+{
+  "description": "Before/after wipes of actual model predictions on simulated I2-2000FPS inputs",
+  "scenes": [
+    "test_00022",
+    "test_00024"
+  ],
+  "frame_window": [
+    1,
+    11
+  ],
+  "center_frame": 6,
+  "spad_frames": 11,
+  "spad_bins": 7,
+  "ppp": 3.25,
+  "cmos_frames": 3,
+  "cmos_read_noise_electrons": 2.0,
+  "seed_per_scene": [
+    1234,
+    1235
+  ],
+  "stage1_checkpoint": "stage1_mono_dcn_h8.pth",
+  "stage1_sha256": "c87239ac6c2d81dec5dfe6cfb8f56ea453e2038da43f61ec54a1ffac13b727ed",
+  "stage2_checkpoint": "DUALQUANTA_T3_stage2.pth",
+  "stage2_sha256": "5cc2bb1c374eba9e366704348370604994682cbe91fdc1eacdaa9eb656d9019e",
+  "input_display": "single center SPAD frame divided by its 99.5th percentile, clipped to [0,1]",
+  "restored_display": "actual RGB prediction divided by alpha, clipped to [0,1], gamma 1/2.2",
+  "size": [
+    960,
+    612
+  ],
+  "duration_ms": 9880
+}

@@ -16,6 +16,12 @@
 
 </div>
 
+<p align="center">
+  <img src="assets/restoration.gif" alt="Animated before-and-after comparison of noisy SPAD measurements and DUALQUANTA colour restoration on playing-card and clock scenes" width="760">
+</p>
+
+*Before/after wipes from actual model predictions on simulated measurements. The input view shows one SPAD frame; DUALQUANTA reconstructs colour from the 11-frame SPAD burst and a three-frame CMOS guide. [Recreate the GIF](misc/create_restoration_gif.py) with your local data and checkpoints.*
+
 ## News
 
 - **2026-12-07:** The preprint is now available on [arXiv](https://arxiv.org/abs/2612.07646).
